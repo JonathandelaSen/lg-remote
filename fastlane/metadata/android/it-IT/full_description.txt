@@ -1,0 +1,26 @@
+Trasforma il tuo telefono Android nel telecomando a infrarossi della tua TV LG. Senza pubblicità, senza internet, senza account.
+
+La maggior parte delle app telecomando per TV LG è piena di pubblicità o ha bisogno del Wi-Fi. Questa funziona come il telecomando che hai trovato con la TV: usa l'emettitore a infrarossi del telefono, quindi non ha bisogno di internet. Non ha nemmeno il permesso di usarlo.
+
+Cosa fa
+• Tutto il telecomando: accensione, INPUT, volume, canali, frecce e OK, indietro, menu, esci, numeri, i quattro tasti colorati e la riproduzione.
+• Tieni premuto il volume, il canale o una freccia e il tasto si ripete, come sul telecomando vero.
+• Vibra a ogni pressione. Tema scuro, pensato per l'uso con una mano.
+• 12 lingue. Da Android 13 in poi puoi scegliere una lingua solo per questa app.
+
+Serve un telefono con emettitore a infrarossi
+È una piccola finestra scura sul bordo superiore del telefono. Ce l'hanno quasi tutti gli Xiaomi, Redmi e POCO e molti modelli Huawei, Honor, OnePlus, Oppo, vivo, Tecno e Infinix. I telefoni Samsung e Google Pixel non ce l'hanno, quindi Google Play non offre loro l'app.
+
+Quali TV
+• Provata su una LG 42LW5500.
+• Le TV LG precedenti al 2014 con telecomando a infrarossi (LCD, LED e plasma) dovrebbero funzionare: usano gli stessi codici.
+• Sulle TV LG webOS (dal 2014 in poi) dovrebbero funzionare le funzioni di base: accensione, volume, canali, frecce, OK e numeri. Alcuni tasti, come Menu, potrebbero aprire una schermata diversa da quella del tuo telecomando.
+• Non funziona con proiettori e soundbar LG, né con altre marche.
+L'hai provata su un'altra LG? Faccelo sapere su github.com/JonathandelaSen/lg-remote/issues
+
+Privacy
+Niente pubblicità, niente statistiche, nessun tracciamento. Senza il permesso di accesso a internet non può inviare nulla da nessuna parte. L'unico permesso che chiede è quello per gli infrarossi.
+
+Libera e open source (GPL-3.0): github.com/JonathandelaSen/lg-remote
+
+LG è un marchio di LG Electronics. Questa app è un progetto indipendente, non realizzato da LG né affiliato a LG.

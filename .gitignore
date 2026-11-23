@@ -8,3 +8,5 @@ local.properties
 captures/
 release.jks
 keystore.properties
+# Clave de la cuenta de servicio de la API de Google Play (fastlane). NO subir a git.
+play-api.json

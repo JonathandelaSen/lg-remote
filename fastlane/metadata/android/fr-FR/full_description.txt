@@ -1,0 +1,26 @@
+Transformez votre téléphone Android en télécommande infrarouge pour votre TV LG. Sans pub, sans internet, sans compte.
+
+La plupart des applis de télécommande pour TV LG sont pleines de pubs ou ont besoin du Wi-Fi. Celle-ci fonctionne comme la télécommande fournie avec votre TV : elle utilise l'émetteur infrarouge de votre téléphone, elle n'a donc pas besoin d'internet. Elle n'a même pas l'autorisation d'y accéder.
+
+Ce qu'elle fait
+• Toute la télécommande : marche/arrêt, INPUT, volume, chaînes, flèches et OK, retour, menu, quitter, chiffres, les quatre touches de couleur et la lecture.
+• Maintenez le volume, la chaîne ou une flèche et la touche se répète, comme sur la vraie télécommande.
+• Vibre à chaque appui. Thème sombre, pensée pour une utilisation à une main.
+• 12 langues. Sous Android 13 ou plus récent, vous pouvez choisir une langue rien que pour cette appli.
+
+Il vous faut un téléphone avec émetteur infrarouge
+C'est une petite fenêtre sombre sur la tranche supérieure du téléphone. La plupart des Xiaomi, Redmi et POCO en ont un, tout comme de nombreux modèles Huawei, Honor, OnePlus, Oppo, vivo, Tecno et Infinix. Les Samsung et les Google Pixel n'en ont pas : Google Play ne leur propose donc pas l'appli.
+
+Quelles TV
+• Testée sur une LG 42LW5500.
+• Les TV LG d'avant 2014 avec télécommande infrarouge (LCD, LED et plasma) devraient fonctionner : elles utilisent les mêmes codes.
+• Sur les TV LG webOS (2014 et après), l'essentiel devrait fonctionner : marche/arrêt, volume, chaînes, flèches, OK et chiffres. Certaines touches, comme Menu, peuvent ouvrir un autre écran que celui de votre télécommande.
+• Ne fonctionne pas avec les projecteurs ni les barres de son LG, ni avec les autres marques.
+Vous l'avez essayée sur une autre LG ? Dites-le-nous sur github.com/JonathandelaSen/lg-remote/issues
+
+Vie privée
+Pas de pub, pas de statistiques, pas de pistage. Sans autorisation internet, elle ne peut rien envoyer nulle part. La seule autorisation demandée est celle de l'infrarouge.
+
+Libre et open source (GPL-3.0) : github.com/JonathandelaSen/lg-remote
+
+LG est une marque de LG Electronics. Cette appli est un projet indépendant, ni conçu par LG ni affilié à LG.

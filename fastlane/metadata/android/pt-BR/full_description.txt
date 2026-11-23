@@ -1,0 +1,26 @@
+Transforme seu celular Android no controle remoto infravermelho da sua TV LG. Sem anúncios, sem internet, sem conta.
+
+A maioria dos apps de controle para TVs LG é cheia de anúncios ou precisa de Wi-Fi. Este funciona como o controle que veio com a sua TV: usa o emissor de infravermelho do celular, então não precisa de internet. Ele nem tem permissão para usá-la.
+
+O que ele faz
+• O controle inteiro: ligar/desligar, INPUT, volume, canais, setas e OK, voltar, menu, sair, números, os quatro botões coloridos e reprodução.
+• Segure o volume, o canal ou uma seta e o botão se repete, como no controle de verdade.
+• Vibra a cada toque. Tema escuro, feito para usar com uma mão.
+• 12 idiomas. No Android 13 ou mais recente, você pode escolher um idioma só para este app.
+
+Você precisa de um celular com emissor de infravermelho
+É uma pequena janela escura na borda de cima do celular. A maioria dos Xiaomi, Redmi e POCO tem, assim como muitos modelos Huawei, Honor, OnePlus, Oppo, vivo, Tecno e Infinix. Celulares Samsung e Google Pixel não têm, por isso o Google Play não oferece o app para eles.
+
+Quais TVs
+• Testado em uma LG 42LW5500.
+• TVs LG anteriores a 2014 com controle infravermelho (LCD, LED e plasma) devem funcionar: usam os mesmos códigos.
+• Nas TVs LG com webOS (de 2014 em diante), o básico deve funcionar: ligar/desligar, volume, canais, setas, OK e números. Alguns botões, como Menu, podem abrir uma tela diferente da do seu controle.
+• Não funciona com projetores nem soundbars LG, nem com outras marcas.
+Testou em outra LG? Conte para a gente em github.com/JonathandelaSen/lg-remote/issues
+
+Privacidade
+Sem anúncios, sem análises, sem rastreamento. Sem permissão de internet, ele não consegue enviar nada para lugar nenhum. A única permissão que ele pede é a do infravermelho.
+
+Livre e de código aberto (GPL-3.0): github.com/JonathandelaSen/lg-remote
+
+LG é uma marca registrada da LG Electronics. Este app é um projeto independente, sem vínculo com a LG.

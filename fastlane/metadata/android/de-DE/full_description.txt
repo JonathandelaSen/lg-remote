@@ -1,0 +1,26 @@
+Machen Sie Ihr Android-Handy zur Infrarot-Fernbedienung für Ihren LG-Fernseher. Ohne Werbung, ohne Internet, ohne Konto.
+
+Die meisten Fernbedienungs-Apps für LG-Fernseher sind voller Werbung oder brauchen WLAN. Diese funktioniert wie die Fernbedienung, die beim Fernseher dabei war: Sie nutzt den Infrarotsender Ihres Handys und braucht daher kein Internet. Sie hat nicht einmal die Berechtigung dazu.
+
+Was sie kann
+• Die ganze Fernbedienung: Ein/Aus, INPUT, Lautstärke, Programme, Pfeiltasten und OK, Zurück, Menü, Beenden, Zahlen, die vier Farbtasten und Wiedergabe.
+• Halten Sie Lautstärke, Programm oder eine Pfeiltaste gedrückt, und die Taste wiederholt sich – genau wie bei der echten Fernbedienung.
+• Vibriert bei jedem Tastendruck. Dunkles Design, für die Bedienung mit einer Hand gemacht.
+• 12 Sprachen. Ab Android 13 können Sie eine eigene Sprache nur für diese App wählen.
+
+Sie brauchen ein Handy mit Infrarotsender
+Das ist ein kleines dunkles Fenster an der Oberkante des Handys. Die meisten Handys von Xiaomi, Redmi und POCO haben einen, ebenso viele Modelle von Huawei, Honor, OnePlus, Oppo, vivo, Tecno und Infinix. Samsung- und Google-Pixel-Handys haben keinen, deshalb bietet Google Play die App dort nicht an.
+
+Welche Fernseher
+• Getestet mit einem LG 42LW5500.
+• LG-Fernseher von vor 2014 mit Infrarot-Fernbedienung (LCD, LED und Plasma) sollten funktionieren: Sie verwenden dieselben Codes.
+• Bei LG-Fernsehern mit webOS (ab 2014) sollten die Grundfunktionen gehen: Ein/Aus, Lautstärke, Programme, Pfeiltasten, OK und Zahlen. Manche Tasten, etwa Menü, öffnen eventuell einen anderen Bildschirm als bei Ihrer Fernbedienung.
+• Funktioniert nicht mit LG-Projektoren, LG-Soundbars oder anderen Marken.
+Auf einem anderen LG ausprobiert? Schreiben Sie uns auf github.com/JonathandelaSen/lg-remote/issues
+
+Privatsphäre
+Keine Werbung, keine Analyse, kein Tracking. Ohne Internetberechtigung kann sie nichts irgendwohin senden. Die einzige Berechtigung, die sie verlangt, ist die für Infrarot.
+
+Frei und quelloffen (GPL-3.0): github.com/JonathandelaSen/lg-remote
+
+LG ist eine Marke von LG Electronics. Diese App ist ein unabhängiges Projekt und steht in keiner Verbindung zu LG.

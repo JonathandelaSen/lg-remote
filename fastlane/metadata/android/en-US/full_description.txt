@@ -1,0 +1,26 @@
+Turn your Android phone into the infrared remote for your LG TV. No ads, no internet, no accounts.
+
+Most remote apps for LG TVs are full of ads or need Wi-Fi. This one works like the remote that came with your TV: it uses your phone's infrared emitter, so it doesn't need the internet. It doesn't even have permission to use it.
+
+What it does
+• The whole remote: power, INPUT, volume, channels, arrows and OK, back, menu, exit, numbers, the four colour buttons and playback.
+• Hold volume, channel or an arrow and it repeats, just like the real remote.
+• Vibrates on every press. Dark theme, made for one hand.
+• 12 languages. On Android 13 and later you can pick a language just for this app.
+
+You need a phone with an infrared emitter
+It's a small dark window on the top edge of the phone. Most Xiaomi, Redmi and POCO phones have one, and so do many Huawei, Honor, OnePlus, Oppo, vivo, Tecno and Infinix models. Samsung and Google Pixel phones don't, so Google Play won't offer the app on them.
+
+Which TVs
+• Tested on an LG 42LW5500.
+• LG TVs from before 2014 with an infrared remote (LCD, LED and plasma) should work: they use the same codes.
+• On LG webOS TVs (2014 onwards) the basics should work: power, volume, channels, arrows, OK and numbers. Some buttons, like Menu, may open a different screen than on your remote.
+• It doesn't work with LG projectors, soundbars or other brands.
+Tried it on another LG? Tell us at github.com/JonathandelaSen/lg-remote/issues
+
+Private
+No ads, no analytics, no tracking. With no internet permission it can't send anything anywhere. The only permission it asks for is the infrared one.
+
+Free and open source (GPL-3.0): github.com/JonathandelaSen/lg-remote
+
+LG is a trademark of LG Electronics. This app is an independent project, not made by or affiliated with LG.

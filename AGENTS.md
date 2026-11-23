@@ -33,10 +33,34 @@ Hay dos por idioma (`screenshot-en.png` / `screenshot-en-more.png` para `README.
 `README.es.md`); la segunda se saca tras `adb shell input swipe 640 2400 640 500 400`. Todas se reducen
 a 720 px de ancho con `sips --resampleWidth 720`.
 
+## Google Play
+
+La ficha está en `fastlane/metadata/android/<idioma>/`: título, descripción corta, descripción larga,
+novedades de cada versión (`changelogs/<versionCode>.txt`) e imágenes. Hay una carpeta por idioma de la app
+(con los códigos de Play: `es-ES`, `pt-BR`, `id`…). `PlayListingTest` comprueba que estén los 12 idiomas, que
+los textos quepan (título 30, corta 80, larga 4000, novedades 500), las novedades de la versión actual, las
+imágenes y el aviso de que la app no es de LG.
+
+- En Play el título es «Remote for LG TV · Infrared» (traducido en cada idioma), no «LG Remote» a secas:
+  Google rechaza títulos que parezcan la app oficial de otra marca. «Infrared» va escrito entero, sin «IR».
+- Las imágenes se generan con `python3 fastlane/make_images.py`, con el emulador arrancado y el APK de debug
+  instalado: captura la app en los 12 idiomas y Chrome las dibuja (capturas 1080×1920 con marco y texto,
+  imagen destacada 1024×500 e icono 512×512). Los textos de las imágenes están en el script. Si cambia la
+  interfaz, se vuelven a generar y se revisan.
+- Firma: Play App Signing con nuestra propia clave (se subió `release.jks` con PEPK). Lo que instala Play va
+  firmado igual que los APK de GitHub, así que unos se instalan encima de otros. `release.jks` es también la
+  clave de subida: si se pierde, se pide otra en la Play Console y, para GitHub, se puede descargar de allí un
+  APK firmado.
+- fastlane (`brew install fastlane`) usa una cuenta de servicio con permiso sobre la app. Su clave es
+  `play-api.json`, en la raíz y **fuera de git**, como `release.jks`.
+
 ## Publicar una versión
 
 1. Subir `versionCode` y `versionName` en `app/build.gradle.kts`.
-2. `./gradlew testDebugUnitTest assembleRelease`
-3. Copiar `app/build/outputs/apk/release/app-release.apk` como `LG-Remote.apk` (el README enlaza a
+2. Escribir las novedades en `fastlane/metadata/android/<idioma>/changelogs/<versionCode>.txt`, en los 12 idiomas.
+3. `./gradlew testDebugUnitTest assembleRelease bundleRelease`
+4. Copiar `app/build/outputs/apk/release/app-release.apk` como `LG-Remote.apk` (el README enlaza a
    `releases/latest/download/LG-Remote.apk`, así que el nombre no puede cambiar).
-4. `gh release create vX.Y LG-Remote.apk --title "LG Remote X.Y" --notes "…"`
+5. `gh release create vX.Y LG-Remote.apk --title "LG Remote X.Y" --notes "…"`
+6. `fastlane supply --aab app/build/outputs/bundle/release/app-release.aab`: sube a producción la versión, la
+   ficha y las imágenes.

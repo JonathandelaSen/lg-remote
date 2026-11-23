@@ -1,0 +1,26 @@
+Jadikan ponsel Android Anda remote inframerah untuk TV LG Anda. Tanpa iklan, tanpa internet, tanpa akun.
+
+Sebagian besar aplikasi remote untuk TV LG penuh iklan atau butuh Wi-Fi. Aplikasi ini bekerja seperti remote bawaan TV Anda: memakai pemancar inframerah di ponsel, jadi tidak butuh internet. Bahkan aplikasi ini tidak punya izin untuk mengaksesnya.
+
+Fiturnya
+• Remote lengkap: daya, INPUT, volume, saluran, tombol panah dan OK, kembali, menu, keluar, angka, empat tombol warna, dan pemutaran.
+• Tahan tombol volume, saluran, atau panah untuk mengulang, persis seperti remote aslinya.
+• Bergetar setiap kali tombol ditekan. Tema gelap, nyaman dipakai dengan satu tangan.
+• 12 bahasa. Di Android 13 ke atas, Anda bisa memilih bahasa khusus untuk aplikasi ini.
+
+Anda perlu ponsel dengan pemancar inframerah
+Bentuknya jendela kecil berwarna gelap di sisi atas ponsel. Sebagian besar ponsel Xiaomi, Redmi, dan POCO memilikinya, begitu juga banyak model Huawei, Honor, OnePlus, Oppo, vivo, Tecno, dan Infinix. Ponsel Samsung dan Google Pixel tidak memilikinya, jadi Google Play tidak menawarkan aplikasi ini untuk ponsel tersebut.
+
+TV yang didukung
+• Sudah diuji di LG 42LW5500.
+• TV LG sebelum 2014 dengan remote inframerah (LCD, LED, dan plasma) seharusnya bisa: kodenya sama.
+• Di TV LG webOS (2014 ke atas), fungsi dasar seharusnya bisa: daya, volume, saluran, panah, OK, dan angka. Beberapa tombol, seperti Menu, mungkin membuka layar yang berbeda dari remote Anda.
+• Tidak bisa untuk proyektor dan soundbar LG, maupun merek lain.
+Sudah coba di LG lain? Kabari kami di github.com/JonathandelaSen/lg-remote/issues
+
+Privasi
+Tanpa iklan, tanpa analitik, tanpa pelacakan. Karena tidak punya izin internet, aplikasi ini tidak bisa mengirim apa pun ke mana pun. Satu-satunya izin yang dimintanya adalah izin inframerah.
+
+Gratis dan open source (GPL-3.0): github.com/JonathandelaSen/lg-remote
+
+LG adalah merek dagang LG Electronics. Aplikasi ini adalah proyek independen, tidak dibuat oleh atau berafiliasi dengan LG.

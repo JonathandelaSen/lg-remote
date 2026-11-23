@@ -1,0 +1,26 @@
+Convierte tu móvil Android en el mando a distancia por infrarrojos de tu tele LG. Sin anuncios, sin internet, sin cuentas.
+
+Las apps de mando para teles LG suelen estar llenas de anuncios o necesitan wifi. Esta funciona como el mando que venía con la tele: usa el emisor de infrarrojos del móvil, así que no necesita internet. Ni siquiera tiene permiso para usarlo.
+
+Qué hace
+• El mando entero: encendido, INPUT, volumen, canales, flechas y OK, atrás, menú, salir, números, los cuatro botones de colores y reproducción.
+• Mantén pulsado el volumen, el canal o una flecha y se repite, como en el mando de verdad.
+• Vibra con cada pulsación. Tema oscuro, pensado para usarlo con una mano.
+• 12 idiomas. En Android 13 o posterior puedes elegir un idioma solo para esta app.
+
+Necesitas un móvil con emisor de infrarrojos
+Es una ventanita oscura en el borde de arriba del móvil. La llevan casi todos los Xiaomi, Redmi y POCO, y muchos Huawei, Honor, OnePlus, Oppo, vivo, Tecno e Infinix. Los Samsung y los Google Pixel no la tienen, así que Google Play no les ofrece la app.
+
+Con qué teles funciona
+• Probada en una LG 42LW5500.
+• Las teles LG anteriores a 2014 con mando de infrarrojos (LCD, LED y plasma) deberían funcionar: usan los mismos códigos.
+• En las LG con webOS (de 2014 en adelante) debería funcionar lo básico: encendido, volumen, canales, flechas, OK y números. Algunos botones, como Menú, pueden abrir una pantalla distinta a la de tu mando.
+• No funciona con proyectores ni barras de sonido LG, ni con otras marcas.
+¿La has probado en otra LG? Cuéntanoslo en github.com/JonathandelaSen/lg-remote/issues
+
+Privada
+Sin anuncios, sin analíticas, sin rastreo. Como no tiene permiso de internet, no puede enviar nada a ningún sitio. El único permiso que pide es el de infrarrojos.
+
+Libre y de código abierto (GPL-3.0): github.com/JonathandelaSen/lg-remote
+
+LG es una marca de LG Electronics. Esta app es un proyecto independiente, sin relación con LG.

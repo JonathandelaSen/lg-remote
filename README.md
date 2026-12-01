@@ -10,7 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/JonathandelaSen/lg-remote/releases/latest/download/LG-Remote.apk"><b>⬇ Download APK</b></a>
+  <a href="https://play.google.com/store/apps/details?id=com.jonathandelasen.lgremote"><b>▶ Google Play</b></a>
+  &nbsp;·&nbsp; <a href="https://github.com/JonathandelaSen/lg-remote/releases/latest/download/LG-Remote.apk"><b>⬇ Download APK</b></a>
   &nbsp;·&nbsp; Android 8.0+ &nbsp;·&nbsp; &lt; 1 MB &nbsp;·&nbsp; GPL-3.0
 </p>
 
@@ -76,12 +77,17 @@ have one, the app tells you as soon as you open it. To check before installing, 
 
 ## Install
 
+The easiest way is to get it from [**Google Play**](https://play.google.com/store/apps/details?id=com.jonathandelasen.lgremote): it updates by itself.
+
+Or install the APK by hand:
+
 1. Download [**LG-Remote.apk**](https://github.com/JonathandelaSen/lg-remote/releases/latest/download/LG-Remote.apk) on your phone.
 2. Open it. Android will ask you to allow installing apps from your browser: allow it.
 3. **Play Protect** will probably say "App blocked to protect your device", because the app doesn't come
    from the Play Store. Tap **"Install anyway"**.
 
-New versions install the same way, over the previous one.
+New versions install the same way, over the previous one. The Google Play app and the APK are signed with
+the same key, so one installs over the other.
 
 > **Installed it before version 2.0?** (when it was called Remoto, or LG Remote 1.2) Uninstall that one first:
 > for Android, 2.0 is a different app, so it won't replace the old one and you'd end up with both.

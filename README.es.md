@@ -10,7 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/JonathandelaSen/lg-remote/releases/latest/download/LG-Remote.apk"><b>⬇ Descargar APK</b></a>
+  <a href="https://play.google.com/store/apps/details?id=com.jonathandelasen.lgremote"><b>▶ Google Play</b></a>
+  &nbsp;·&nbsp; <a href="https://github.com/JonathandelaSen/lg-remote/releases/latest/download/LG-Remote.apk"><b>⬇ Descargar APK</b></a>
   &nbsp;·&nbsp; Android 8.0+ &nbsp;·&nbsp; &lt; 1 MB &nbsp;·&nbsp; GPL-3.0
 </p>
 
@@ -76,12 +77,17 @@ modelo en [GSMArena](https://www.gsmarena.com): si *Infrared port* (en *Comms*) 
 
 ## Instalar
 
+Lo más fácil es bajarla de [**Google Play**](https://play.google.com/store/apps/details?id=com.jonathandelasen.lgremote): se actualiza sola.
+
+O instala el APK a mano:
+
 1. Descarga [**LG-Remote.apk**](https://github.com/JonathandelaSen/lg-remote/releases/latest/download/LG-Remote.apk) desde el móvil.
 2. Ábrelo. Android te pedirá permiso para instalar apps desde el navegador: acéptalo.
 3. Es normal que **Play Protect** diga «Aplicación bloqueada para proteger tu dispositivo», porque no
    viene de Play Store. Pulsa **«Instalar de todas formas»**.
 
-Las versiones nuevas se instalan igual, encima de la anterior.
+Las versiones nuevas se instalan igual, encima de la anterior. La app de Google Play y el APK van firmados
+con la misma clave, así que una se instala encima de la otra.
 
 > **¿La instalaste antes de la 2.0?** (cuando se llamaba Remoto, o LG Remote 1.2) Desinstala esa primero:
 > para Android la 2.0 es otra app, así que no sustituye a la vieja y te quedarían las dos.

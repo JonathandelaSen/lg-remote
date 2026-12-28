@@ -5,6 +5,7 @@ La maggior parte delle app telecomando per TV LG è piena di pubblicità o ha bi
 Cosa fa
 • Tutto il telecomando: accensione, INPUT, volume, canali, frecce e OK, indietro, menu, esci, numeri, i quattro tasti colorati e la riproduzione.
 • Tieni premuto il volume, il canale o una freccia e il tasto si ripete, come sul telecomando vero.
+• Widget per la schermata Home: 8 tasti senza aprire l'app. Li scegli tu, anche quelli che vanno direttamente a HDMI 1, 2, 3 o 4.
 • Vibra a ogni pressione. Tema scuro, pensato per l'uso con una mano.
 • 12 lingue. Da Android 13 in poi puoi scegliere una lingua solo per questa app.
 

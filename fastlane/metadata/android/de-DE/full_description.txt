@@ -5,6 +5,7 @@ Die meisten Fernbedienungs-Apps für LG-Fernseher sind voller Werbung oder brauc
 Was sie kann
 • Die ganze Fernbedienung: Ein/Aus, INPUT, Lautstärke, Programme, Pfeiltasten und OK, Zurück, Menü, Beenden, Zahlen, die vier Farbtasten und Wiedergabe.
 • Halten Sie Lautstärke, Programm oder eine Pfeiltaste gedrückt, und die Taste wiederholt sich – genau wie bei der echten Fernbedienung.
+• Widget für den Startbildschirm: 8 Tasten, ohne die App zu öffnen. Sie wählen sie selbst aus, auch direkt zu HDMI 1, 2, 3 oder 4.
 • Vibriert bei jedem Tastendruck. Dunkles Design, für die Bedienung mit einer Hand gemacht.
 • 12 Sprachen. Ab Android 13 können Sie eine eigene Sprache nur für diese App wählen.
 

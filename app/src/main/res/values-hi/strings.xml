@@ -25,4 +25,12 @@
     <string name="pause">रोकें</string>
     <string name="stop">बंद करें</string>
     <string name="fast_forward">फ़ास्ट फ़ॉरवर्ड</string>
+
+    <string name="open_app">ऐप खोलें</string>
+    <string name="widget_description">ऐप खोले बिना आपके सबसे ज़रूरी बटन</string>
+    <string name="widget_title">विजेट के बटन</string>
+    <string name="widget_hint">विजेट के किसी बटन पर टैप करें, फिर नीचे चुनें कि वह क्या करे।</string>
+    <string name="widget_add">बटन जोड़ें</string>
+    <string name="widget_remove">हटाएँ</string>
+    <string name="save">सेव करें</string>
 </resources>

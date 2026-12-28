@@ -3,13 +3,19 @@ package com.jonathandelasen.lgremote.ir
 import android.content.Context
 import android.hardware.ConsumerIrManager
 import android.util.Log
+import java.util.concurrent.Executor
 import java.util.concurrent.ExecutorService
 import java.util.concurrent.Executors
 
-/** Emisor de infrarrojos del móvil. Si no tiene, [available] es `false` y no envía nada. */
-class IrRemote(context: Context) {
+/**
+ * Emisor de infrarrojos del móvil. Si no tiene, [available] es `false` y no envía nada.
+ * Emite en [executor], porque bloquea ~70 ms: por defecto, un hilo propio que se para con [close].
+ */
+class IrRemote(
+    context: Context,
+    private val executor: Executor = Executors.newSingleThreadExecutor(),
+) {
     private val ir: ConsumerIrManager? = context.getSystemService(ConsumerIrManager::class.java)
-    private val executor: ExecutorService = Executors.newSingleThreadExecutor()
 
     val available: Boolean = ir?.hasIrEmitter() == true
 
@@ -23,7 +29,9 @@ class IrRemote(context: Context) {
         if (available) sender.send(key, isRepeat)
     }
 
-    fun close() = executor.shutdown()
+    fun close() {
+        (executor as? ExecutorService)?.shutdown()
+    }
 
     private companion object {
         const val TAG = "IrRemote"

@@ -25,4 +25,12 @@
     <string name="pause">Pause</string>
     <string name="stop">Arrêt</string>
     <string name="fast_forward">Avance rapide</string>
+
+    <string name="open_app">Ouvrir l\'appli</string>
+    <string name="widget_description">Vos touches préférées, sans ouvrir l\'appli</string>
+    <string name="widget_title">Touches du widget</string>
+    <string name="widget_hint">Touchez une touche du widget, puis choisissez sa fonction ci-dessous.</string>
+    <string name="widget_add">Ajouter un bouton</string>
+    <string name="widget_remove">Supprimer</string>
+    <string name="save">Enregistrer</string>
 </resources>

@@ -1,0 +1,3 @@
+New: resizable home screen widget. Use the remote without opening the app, from a single button up to the whole screen, with the buttons you choose — including direct HDMI 1–4.
+
+To add it, press and hold an empty spot on your home screen, tap Widgets and look for LG Remote.

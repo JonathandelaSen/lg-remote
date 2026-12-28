@@ -5,6 +5,7 @@ Sebagian besar aplikasi remote untuk TV LG penuh iklan atau butuh Wi-Fi. Aplikas
 Fiturnya
 • Remote lengkap: daya, INPUT, volume, saluran, tombol panah dan OK, kembali, menu, keluar, angka, empat tombol warna, dan pemutaran.
 • Tahan tombol volume, saluran, atau panah untuk mengulang, persis seperti remote aslinya.
+• Widget layar utama: 8 tombol tanpa membuka aplikasi. Anda yang memilih, termasuk tombol yang langsung ke HDMI 1, 2, 3, atau 4.
 • Bergetar setiap kali tombol ditekan. Tema gelap, nyaman dipakai dengan satu tangan.
 • 12 bahasa. Di Android 13 ke atas, Anda bisa memilih bahasa khusus untuk aplikasi ini.
 

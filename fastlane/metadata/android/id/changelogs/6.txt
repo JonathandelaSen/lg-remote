@@ -1,0 +1,3 @@
+Baru: widget layar utama yang bisa diubah ukurannya. Pakai remote tanpa membuka aplikasi, dari satu tombol sampai satu layar penuh, dengan tombol pilihan Anda, termasuk langsung ke HDMI 1–4.
+
+Untuk menambahkannya, tekan lama area kosong di layar utama, ketuk Widget, lalu cari LG Remote.

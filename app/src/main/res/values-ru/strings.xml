@@ -25,4 +25,12 @@
     <string name="pause">Пауза</string>
     <string name="stop">Стоп</string>
     <string name="fast_forward">Перемотка вперёд</string>
+
+    <string name="open_app">Открыть приложение</string>
+    <string name="widget_description">Самые нужные кнопки без запуска приложения</string>
+    <string name="widget_title">Кнопки виджета</string>
+    <string name="widget_hint">Нажмите кнопку виджета и выберите ниже, что она делает.</string>
+    <string name="widget_add">Добавить кнопку</string>
+    <string name="widget_remove">Удалить</string>
+    <string name="save">Сохранить</string>
 </resources>

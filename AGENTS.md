@@ -15,6 +15,16 @@
 - Un código IR nuevo se añade a `LgKey`, a la tabla de botones de los dos README y, si hay valor publicado,
   a la tabla de `LgKeyTest`.
 
+## Widget
+
+- `RemoteWidget` lo pinta y emite; `WidgetButtons` son sus 8 botones y cómo se guardan (por nombre de `LgKey`: no
+  renombrar teclas, o los widgets ya colocados perderían ese botón); `KeyFace` dice cómo se ve cada tecla.
+- En un móvil sin infrarrojos sus botones abren la app, salvo en debug, para poder probarlos en el emulador:
+  `adb shell dumpsys activity broadcasts | grep lgkey` enseña qué tecla ha mandado cada toque.
+- Para probarlo con la app cerrada, `adb shell am kill`; con `force-stop` Android desactiva el widget.
+- `drawable-nodpi/widget_preview.png` (selector de widgets y README) es una captura del widget de fábrica. Si
+  cambia su aspecto, se vuelve a sacar.
+
 ## Firma
 
 `release.jks` y `keystore.properties` están en la raíz y **fuera de git**. Sin ellos no se pueden
@@ -44,7 +54,7 @@ imágenes y el aviso de que la app no es de LG.
 - En Play el título es «Remote for LG TV · Infrared» (traducido en cada idioma), no «LG Remote» a secas:
   Google rechaza títulos que parezcan la app oficial de otra marca. «Infrared» va escrito entero, sin «IR».
 - Las imágenes se generan con `python3 fastlane/make_images.py`, con el emulador arrancado y el APK de debug
-  instalado: captura la app en los 12 idiomas y Chrome las dibuja (capturas 1080×1920 con marco y texto,
+  instalado: captura la app en los 12 idiomas y Chrome las dibuja (4 capturas 1080×1920 con marco y texto,
   imagen destacada 1024×500 e icono 512×512). Los textos de las imágenes están en el script. Si cambia la
   interfaz, se vuelven a generar y se revisan.
 - Firma: Play App Signing con nuestra propia clave (se subió `release.jks` con PEPK). Lo que instala Play va
@@ -61,6 +71,9 @@ imágenes y el aviso de que la app no es de LG.
 3. `./gradlew testDebugUnitTest assembleRelease bundleRelease`
 4. Copiar `app/build/outputs/apk/release/app-release.apk` como `LG-Remote.apk` (el README enlaza a
    `releases/latest/download/LG-Remote.apk`, así que el nombre no puede cambiar).
-5. `gh release create vX.Y LG-Remote.apk --title "LG Remote X.Y" --notes "…"`
-6. `fastlane supply --aab app/build/outputs/bundle/release/app-release.aab`: sube a producción la versión, la
-   ficha y las imágenes.
+5. Probarla antes desde Play, en pruebas internas (solo la ven los testers de la lista de la Play Console):
+   `fastlane supply --track internal --aab app/build/outputs/bundle/release/app-release.aab --skip_upload_metadata true --skip_upload_images true --skip_upload_screenshots true`.
+   Sin la ficha ni las imágenes: son las mismas para todos los canales y anunciarían algo que aún no está en producción.
+6. Cuando esté probada, `fastlane supply --track internal --track_promote_to production --version_code N`: pasa
+   esa versión a producción y sube la ficha y las imágenes.
+7. `gh release create vX.Y LG-Remote.apk --title "LG Remote X.Y" --notes "…"`

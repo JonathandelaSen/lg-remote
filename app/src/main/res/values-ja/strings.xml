@@ -25,4 +25,12 @@
     <string name="pause">一時停止</string>
     <string name="stop">停止</string>
     <string name="fast_forward">早送り</string>
+
+    <string name="open_app">アプリを開く</string>
+    <string name="widget_description">よく使うボタンを、アプリを開かずに</string>
+    <string name="widget_title">ウィジェットのボタン</string>
+    <string name="widget_hint">ウィジェットのボタンをタップし、下から機能を選んでください。</string>
+    <string name="widget_add">ボタンを追加</string>
+    <string name="widget_remove">削除</string>
+    <string name="save">保存</string>
 </resources>

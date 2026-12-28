@@ -1,0 +1,3 @@
+Novidade: widget redimensionável para a tela inicial. Use o controle sem abrir o app, de um único botão até a tela inteira, com os botões que você escolher — inclusive HDMI 1–4 direto.
+
+Para adicionar, toque e segure um espaço vazio da tela inicial, toque em Widgets e procure LG Remote.

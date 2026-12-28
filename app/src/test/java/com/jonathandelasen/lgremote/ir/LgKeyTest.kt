@@ -11,6 +11,10 @@ class LgKeyTest {
     private val published = mapOf(
         LgKey.POWER to 0x20DF10EFL,
         LgKey.INPUT to 0x20DFD02FL,
+        LgKey.HDMI_1 to 0x20DF738CL,
+        LgKey.HDMI_2 to 0x20DF33CCL,
+        LgKey.HDMI_3 to 0x20DF9768L,
+        LgKey.HDMI_4 to 0x20DF5BA4L,
         LgKey.MUTE to 0x20DF906FL,
         LgKey.VOL_UP to 0x20DF40BFL,
         LgKey.VOL_DOWN to 0x20DFC03FL,

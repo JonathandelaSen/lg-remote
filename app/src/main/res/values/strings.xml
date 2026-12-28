@@ -34,4 +34,12 @@
     <string name="pause">Pause</string>
     <string name="stop">Stop</string>
     <string name="fast_forward">Fast forward</string>
+
+    <string name="open_app">Open the app</string>
+    <string name="widget_description">The buttons you use most, without opening the app</string>
+    <string name="widget_title">Widget buttons</string>
+    <string name="widget_hint">Tap a button on the widget, then choose below what it does.</string>
+    <string name="widget_add">Add button</string>
+    <string name="widget_remove">Remove</string>
+    <string name="save">Save</string>
 </resources>

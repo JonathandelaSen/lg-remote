@@ -7,6 +7,11 @@ package com.jonathandelasen.lgremote.ir
 enum class LgKey(val command: Int, val repeats: Boolean = false) {
     POWER(0x08),
     INPUT(0x0B),
+    /** Van directas a esa entrada, sin pasar por la lista de INPUT. No están en el mando físico. */
+    HDMI_1(0xCE),
+    HDMI_2(0xCC),
+    HDMI_3(0xE9),
+    HDMI_4(0xDA),
     TV_RADIO(0xF0),
     MUTE(0x09),
 

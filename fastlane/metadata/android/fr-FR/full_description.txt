@@ -5,6 +5,7 @@ La plupart des applis de télécommande pour TV LG sont pleines de pubs ou ont b
 Ce qu'elle fait
 • Toute la télécommande : marche/arrêt, INPUT, volume, chaînes, flèches et OK, retour, menu, quitter, chiffres, les quatre touches de couleur et la lecture.
 • Maintenez le volume, la chaîne ou une flèche et la touche se répète, comme sur la vraie télécommande.
+• Widget pour l'écran d'accueil : 8 touches sans ouvrir l'appli. C'est vous qui les choisissez, y compris l'accès direct à HDMI 1, 2, 3 ou 4.
 • Vibre à chaque appui. Thème sombre, pensée pour une utilisation à une main.
 • 12 langues. Sous Android 13 ou plus récent, vous pouvez choisir une langue rien que pour cette appli.
 

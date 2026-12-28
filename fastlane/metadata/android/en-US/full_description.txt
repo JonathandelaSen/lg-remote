@@ -5,6 +5,7 @@ Most remote apps for LG TVs are full of ads or need Wi-Fi. This one works like t
 What it does
 • The whole remote: power, INPUT, volume, channels, arrows and OK, back, menu, exit, numbers, the four colour buttons and playback.
 • Hold volume, channel or an arrow and it repeats, just like the real remote.
+• Home screen widget: 8 buttons, without opening the app. You choose them, including ones that go straight to HDMI 1, 2, 3 or 4.
 • Vibrates on every press. Dark theme, made for one hand.
 • 12 languages. On Android 13 and later you can pick a language just for this app.
 

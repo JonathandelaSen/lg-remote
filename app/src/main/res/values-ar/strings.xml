@@ -25,4 +25,12 @@
     <string name="pause">إيقاف مؤقت</string>
     <string name="stop">إيقاف</string>
     <string name="fast_forward">تقديم سريع</string>
+
+    <string name="open_app">فتح التطبيق</string>
+    <string name="widget_description">الأزرار التي تستخدمها أكثر، دون فتح التطبيق</string>
+    <string name="widget_title">أزرار الأداة</string>
+    <string name="widget_hint">اضغط على زر في الأداة، ثم اختر وظيفته من الأسفل.</string>
+    <string name="widget_add">إضافة زر</string>
+    <string name="widget_remove">إزالة</string>
+    <string name="save">حفظ</string>
 </resources>

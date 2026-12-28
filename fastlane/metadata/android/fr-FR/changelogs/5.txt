@@ -1,0 +1,3 @@
+Nouveau : widget redimensionnable pour l'écran d'accueil. Utilisez la télécommande sans ouvrir l'appli, d'une seule touche à tout l'écran, avec les touches de votre choix, dont l'accès direct à HDMI 1–4.
+
+Pour l'ajouter, appuyez longuement sur un espace vide de l'écran d'accueil, touchez Widgets et cherchez LG Remote.

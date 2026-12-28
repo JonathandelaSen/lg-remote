@@ -60,7 +60,8 @@ class PlayListingTest {
     @Test
     fun `cada idioma tiene icono, imagen destacada y capturas`() {
         for (dir in locales) {
-            for (image in listOf("icon.png", "featureGraphic.jpg", "phoneScreenshots/1.jpg", "phoneScreenshots/2.jpg")) {
+            val screenshots = (1..4).map { "phoneScreenshots/$it.jpg" }
+            for (image in screenshots + "icon.png" + "featureGraphic.jpg") {
                 assertTrue("Falta ${dir.name}/images/$image", File(dir, "images/$image").exists())
             }
         }

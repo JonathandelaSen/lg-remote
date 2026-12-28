@@ -5,6 +5,7 @@ A maioria dos apps de controle para TVs LG é cheia de anúncios ou precisa de W
 O que ele faz
 • O controle inteiro: ligar/desligar, INPUT, volume, canais, setas e OK, voltar, menu, sair, números, os quatro botões coloridos e reprodução.
 • Segure o volume, o canal ou uma seta e o botão se repete, como no controle de verdade.
+• Widget para a tela inicial: 8 botões sem abrir o app. Você escolhe quais, inclusive os que vão direto para HDMI 1, 2, 3 ou 4.
 • Vibra a cada toque. Tema escuro, feito para usar com uma mão.
 • 12 idiomas. No Android 13 ou mais recente, você pode escolher um idioma só para este app.
 

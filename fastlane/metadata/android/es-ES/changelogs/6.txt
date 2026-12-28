@@ -1,0 +1,3 @@
+Novedad: widget redimensionable para la pantalla de inicio. Usa el mando sin abrir la app, desde un solo botón hasta toda la pantalla, con los botones que elijas — también HDMI 1–4 directos.
+
+Para ponerlo, mantén pulsado un hueco de la pantalla de inicio, toca Widgets y busca LG Remote.

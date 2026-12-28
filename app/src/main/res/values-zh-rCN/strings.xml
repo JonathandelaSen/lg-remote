@@ -25,4 +25,12 @@
     <string name="pause">暂停</string>
     <string name="stop">停止</string>
     <string name="fast_forward">快进</string>
+
+    <string name="open_app">打开应用</string>
+    <string name="widget_description">无需打开应用，即可使用常用按键</string>
+    <string name="widget_title">小部件按键</string>
+    <string name="widget_hint">点按小部件上的按键，然后在下方选择其功能。</string>
+    <string name="widget_add">添加按钮</string>
+    <string name="widget_remove">移除</string>
+    <string name="save">保存</string>
 </resources>

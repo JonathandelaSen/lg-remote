@@ -25,4 +25,12 @@
     <string name="pause">Jeda</string>
     <string name="stop">Berhenti</string>
     <string name="fast_forward">Maju cepat</string>
+
+    <string name="open_app">Buka aplikasi</string>
+    <string name="widget_description">Tombol yang paling sering dipakai, tanpa membuka aplikasi</string>
+    <string name="widget_title">Tombol widget</string>
+    <string name="widget_hint">Ketuk tombol di widget, lalu pilih fungsinya di bawah.</string>
+    <string name="widget_add">Tambah tombol</string>
+    <string name="widget_remove">Hapus</string>
+    <string name="save">Simpan</string>
 </resources>

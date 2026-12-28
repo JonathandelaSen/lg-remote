@@ -1,5 +1,6 @@
 package com.jonathandelasen.lgremote.ui
 
+import androidx.annotation.DrawableRes
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -29,8 +30,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.RectangleShape
-import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalLayoutDirection
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.Dp
@@ -181,10 +182,10 @@ private fun Rocker(
     height: Dp,
     upKey: LgKey,
     upDescription: String,
-    upIcon: ImageVector,
+    @DrawableRes upIcon: Int,
     downKey: LgKey,
     downDescription: String,
-    downIcon: ImageVector,
+    @DrawableRes downIcon: Int,
     onKey: OnKey,
 ) {
     Column(
@@ -312,7 +313,7 @@ private fun RowScope.TextKey(label: String, key: LgKey, onKey: OnKey, height: Dp
 }
 
 @Composable
-private fun RowScope.IconKey(description: String, icon: ImageVector, key: LgKey, onKey: OnKey) {
+private fun RowScope.IconKey(description: String, @DrawableRes icon: Int, key: LgKey, onKey: OnKey) {
     RemoteButton(
         description = description,
         onPress = { onKey(key, it) },
@@ -323,7 +324,7 @@ private fun RowScope.IconKey(description: String, icon: ImageVector, key: LgKey,
 @Composable
 private fun RowScope.IconTextKey(
     label: String,
-    icon: ImageVector,
+    @DrawableRes icon: Int,
     key: LgKey,
     onKey: OnKey,
     height: Dp = 52.dp,
@@ -354,6 +355,6 @@ private fun SectionTitle(text: String) {
 }
 
 @Composable
-fun KeyIcon(icon: ImageVector, tint: Color = Palette.OnKey, size: Dp = 24.dp) {
-    Icon(imageVector = icon, contentDescription = null, tint = tint, modifier = Modifier.size(size))
+fun KeyIcon(@DrawableRes icon: Int, tint: Color = Palette.OnKey, size: Dp = 24.dp) {
+    Icon(painter = painterResource(icon), contentDescription = null, tint = tint, modifier = Modifier.size(size))
 }

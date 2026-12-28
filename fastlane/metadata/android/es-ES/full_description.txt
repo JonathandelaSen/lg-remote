@@ -5,6 +5,7 @@ Las apps de mando para teles LG suelen estar llenas de anuncios o necesitan wifi
 Qué hace
 • El mando entero: encendido, INPUT, volumen, canales, flechas y OK, atrás, menú, salir, números, los cuatro botones de colores y reproducción.
 • Mantén pulsado el volumen, el canal o una flecha y se repite, como en el mando de verdad.
+• Widget para la pantalla de inicio: 8 botones sin abrir la app. Los eliges tú, y pueden ir directos a HDMI 1, 2, 3 o 4.
 • Vibra con cada pulsación. Tema oscuro, pensado para usarlo con una mano.
 • 12 idiomas. En Android 13 o posterior puedes elegir un idioma solo para esta app.
 

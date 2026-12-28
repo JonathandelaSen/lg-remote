@@ -31,4 +31,12 @@
     <string name="pause">Pausa</string>
     <string name="stop">Parar</string>
     <string name="fast_forward">Avanzar</string>
+
+    <string name="open_app">Abrir la app</string>
+    <string name="widget_description">Los botones que más usas, sin abrir la app</string>
+    <string name="widget_title">Botones del widget</string>
+    <string name="widget_hint">Toca un botón del widget y elige abajo qué hace.</string>
+    <string name="widget_add">Añadir botón</string>
+    <string name="widget_remove">Quitar</string>
+    <string name="save">Guardar</string>
 </resources>

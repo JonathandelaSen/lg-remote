@@ -28,7 +28,8 @@ blaster, without ads. It has no internet permission, so it can't send anything a
 
 - **The whole remote:** power, volume, channels, d-pad, numbers, colour buttons, menus and playback.
 - **Press and hold** volume, channel or the arrows and they repeat, just like the real remote.
-- **Vibrates on every press**, dark theme, made for one-handed use.
+- **Home screen widget:** resizable, from 1 button up to a full screen, with the buttons you choose. [More below](#widget).
+- **Vibrates on every press** in the app, dark theme, made for one-handed use.
 - **12 languages:** English, Spanish, Chinese, Hindi, Arabic, Portuguese, French, Russian, German,
   Japanese, Indonesian and Italian. It follows your phone's language, and on Android 13+ you can pick
   another one just for this app. Spotted a clumsy translation?
@@ -92,18 +93,41 @@ the same key, so one installs over the other.
 > **Installed it before version 2.0?** (when it was called Remoto, or LG Remote 1.2) Uninstall that one first:
 > for Android, 2.0 is a different app, so it won't replace the old one and you'd end up with both.
 
+## Widget
+
+<p align="center">
+  <img src="app/src/main/res/drawable-nodpi/widget_preview.png" width="360" alt="Home screen widget">
+</p>
+
+Press and hold an empty spot on your home screen, tap **Widgets** and look for LG Remote. It starts with 8
+buttons, and you can resize it from a single 1×1 button up to the whole screen. When you place it you choose
+how many buttons it has and what each one does: any button on the remote, a direct jump to **HDMI 1, 2, 3 or 4**
+(say, the one your Chromecast is plugged into) or opening the app.
+
+- **To resize or change buttons:** drag the edges of the widget to resize it and the grid adapts automatically.
+  On Android 12+, press and hold it and tap its settings to add, remove or replace buttons. If your phone
+  doesn't show them, remove the widget and place it again.
+- **One tap, one press:** Android widgets don't support press and hold, so the volume goes up one step per tap.
+  They don't vibrate either.
+- **HDMI doesn't switch?** Some TVs may ignore the direct HDMI codes. Use the INPUT button instead.
+
 ## Buttons
 
 <details>
-<summary>All 46 buttons and their infrared codes</summary>
+<summary>All 50 buttons and their infrared codes</summary>
 
 All LG TVs use the **NEC** protocol at 38 kHz with address `0x04`. The "NEC code" column is the 32-bit
-format used in public remote tables (LIRC, Arduino).
+format used in public remote tables (LIRC, Arduino). HDMI 1–4 aren't on the physical remote: they're only in the
+[widget](#widget), and haven't been tested on a real TV yet.
 
 | Button | Command | NEC code |
 |---|---|---|
 | ⏻ Power | `0x08` | `0x20DF10EF` |
 | INPUT | `0x0B` | `0x20DFD02F` |
+| HDMI 1 | `0xCE` | `0x20DF738C` |
+| HDMI 2 | `0xCC` | `0x20DF33CC` |
+| HDMI 3 | `0xE9` | `0x20DF9768` |
+| HDMI 4 | `0xDA` | `0x20DF5BA4` |
 | TV/RAD | `0xF0` | `0x20DF0FF0` |
 | Mute | `0x09` | `0x20DF906F` |
 | VOL + | `0x02` | `0x20DF40BF` |
@@ -173,6 +197,7 @@ installed over the version published here.
 | `ir/LgKey.kt` | The buttons and their command numbers |
 | `ir/KeySender.kt` | Send queue: while a button is held it drops repeats if it falls behind, so it stops the moment you let go |
 | `ui/` | Jetpack Compose interface |
+| `widget/` | Home screen widget and the screen to choose its buttons |
 
 ## License
 

@@ -29,7 +29,8 @@ enviar nada a ningún sitio.
 
 - **Todo el mando:** encendido, volumen, canales, cruceta, números, colores, menús y reproducción.
 - **Mantén pulsado** volumen, canal o flechas y se repite, como en el mando de verdad.
-- **Vibra al pulsar**, tema oscuro y pensado para usarse con una mano.
+- **Widget para la pantalla de inicio:** redimensionable, desde 1 botón hasta toda la pantalla, con los botones que elijas. [Más abajo](#widget).
+- **Vibra al pulsar** en la app, tema oscuro y pensado para usarse con una mano.
 - **En 12 idiomas:** español, inglés, chino, hindi, árabe, portugués, francés, ruso, alemán, japonés,
   indonesio e italiano. Sale en el idioma del móvil, y en Android 13+ se puede cambiar solo para esta app.
   ¿Una traducción mejorable? [Abre un issue](https://github.com/JonathandelaSen/lg-remote/issues/new).
@@ -92,18 +93,41 @@ con la misma clave, así que una se instala encima de la otra.
 > **¿La instalaste antes de la 2.0?** (cuando se llamaba Remoto, o LG Remote 1.2) Desinstala esa primero:
 > para Android la 2.0 es otra app, así que no sustituye a la vieja y te quedarían las dos.
 
+## Widget
+
+<p align="center">
+  <img src="app/src/main/res/drawable-nodpi/widget_preview.png" width="360" alt="Widget de la pantalla de inicio">
+</p>
+
+Mantén pulsado un hueco de la pantalla de inicio, toca **Widgets** y busca LG Remote. Empieza con 8 botones y
+puedes redimensionarlo desde un solo botón (1×1) hasta toda la pantalla. Al colocarlo eliges cuántos botones
+tiene y qué hace cada uno: cualquiera del mando, ir directo a **HDMI 1, 2, 3 o 4** (por ejemplo, donde tengas el
+Chromecast) o abrir la app.
+
+- **Para cambiar el tamaño o los botones:** arrastra los bordes del widget y la cuadrícula se adapta sola. En
+  Android 12+, mantén pulsado el widget y toca sus ajustes para añadir, quitar o cambiar botones. Si tu móvil
+  no los muestra, quita el widget y vuelve a colocarlo.
+- **Un toque, una pulsación:** los widgets de Android no permiten mantener pulsado, así que el volumen sube un
+  paso por toque. Tampoco vibran.
+- **¿No cambia de HDMI?** Puede que alguna tele ignore los códigos directos de HDMI. Usa entonces el botón INPUT.
+
 ## Botones
 
 <details>
-<summary>Los 46 botones y su código de infrarrojos</summary>
+<summary>Los 50 botones y su código de infrarrojos</summary>
 
 Todas las LG usan el protocolo **NEC** a 38 kHz con la dirección `0x04`. La columna «Código NEC» es
-el formato de 32 bits de las tablas públicas de mandos (LIRC, Arduino).
+el formato de 32 bits de las tablas públicas de mandos (LIRC, Arduino). HDMI 1–4 no están en el mando físico:
+solo salen en el [widget](#widget), y aún no se han probado en una tele de verdad.
 
 | Botón | Orden | Código NEC |
 |---|---|---|
 | ⏻ Encender | `0x08` | `0x20DF10EF` |
 | INPUT | `0x0B` | `0x20DFD02F` |
+| HDMI 1 | `0xCE` | `0x20DF738C` |
+| HDMI 2 | `0xCC` | `0x20DF33CC` |
+| HDMI 3 | `0xE9` | `0x20DF9768` |
+| HDMI 4 | `0xDA` | `0x20DF5BA4` |
 | TV/RAD | `0xF0` | `0x20DF0FF0` |
 | Silencio | `0x09` | `0x20DF906F` |
 | VOL + | `0x02` | `0x20DF40BF` |
@@ -173,6 +197,7 @@ instalar encima de la versión publicada aquí.
 | `ir/LgKey.kt` | Los botones y su número de orden |
 | `ir/KeySender.kt` | Cola de envío: al mantener pulsado descarta repeticiones si va atrasado, para que al soltar se pare en seco |
 | `ui/` | Interfaz en Jetpack Compose |
+| `widget/` | Widget de la pantalla de inicio y la pantalla para elegir sus botones |
 
 ## Licencia
 
